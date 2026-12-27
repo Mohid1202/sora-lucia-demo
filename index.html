@@ -239,15 +239,73 @@ footer.site b{display:block;color:#fff;margin-bottom:6px}
  .mbar a{text-align:center;text-decoration:none;color:#fff;background:#ffffff14;border-radius:6px;padding:12px 4px;font:700 13.5px var(--sans)}
  .mbar a:first-child{background:var(--wine)}
 }
+
+/* === v2 bold === */
+.top .topr{display:flex;gap:10px;align-items:center}.top .topr a{text-decoration:none}
+.navr{display:flex;align-items:center;gap:12px}
+.lang{display:flex;background:#fff;border:2px solid var(--wine);border-radius:99px;overflow:hidden;box-shadow:0 6px 18px -10px #7B2629}
+.lang button{background:none;border:0;color:var(--wine);padding:8px 14px;font:600 14px var(--sans);cursor:pointer;display:flex;gap:6px;align-items:center}
+.lang button.on{background:var(--wine);color:#fff}
+.hero{background:radial-gradient(ellipse at 75% 30%,#5a1a1d 0,#2a0b0d 55%,#1c0708 100%);color:var(--parch);border:0}
+.hero::before{content:"";position:absolute;inset:0;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M30 0l30 30-30 30L0 30z' fill='none' stroke='%23C8923A' stroke-width='1'/%3E%3C/svg%3E")}
+.hglow{position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(#C8923A33,transparent 65%);right:-100px;top:-150px;animation:glow 8s ease-in-out infinite alternate}
+@keyframes glow{to{transform:translate(-80px,60px) scale(1.15)}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 1.05fr;gap:50px;align-items:center;padding-top:70px;padding-bottom:100px}
+.since{display:flex;align-items:center;gap:14px;font:700 12px var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--ochre)}
+.since .ln{width:40px;height:1px;background:var(--ochre)}.hero .since span{color:var(--ochre);font:700 12px var(--sans);letter-spacing:.28em}
+.hlogo{width:min(380px,80%);margin:22px 0 4px;filter:drop-shadow(0 10px 30px #0008)}
+.hero h1{color:#fff;font-size:clamp(46px,5.6vw,80px);margin:10px 0 20px}
+.hero h1 em{color:var(--ochre)}
+.hero p.lead{color:#E6CDB7;font-size:20px}
+.hero p.lead b{color:#fff;font:italic 500 1.15em var(--serif);border-bottom:2px solid var(--ochre);display:inline-block;transition:opacity .35s}
+.btn-gold{background:linear-gradient(135deg,#d9a54a,#b97f28);color:#2a0b0d;box-shadow:0 14px 30px -14px #C8923A}
+.btn-ghost{border:1.5px solid #F3E7CC66;color:var(--parch)}
+.hero .proof strong{color:#fff}.hero .proof div{color:#C9AE97}
+.hpics{position:relative;height:620px}
+.hp{position:absolute;overflow:hidden;box-shadow:0 40px 80px -30px #000c;border:6px solid #F3E7CC}
+.hp img{width:100%;height:100%;object-fit:cover;transition:transform 6s ease}
+.hp:hover img{transform:scale(1.08)}
+.hp.a{width:58%;height:78%;left:0;top:0;border-radius:300px 300px 8px 8px;animation:float 7s ease-in-out infinite}
+.hp.b{width:46%;height:46%;right:0;top:4%;border-radius:8px;animation:float 8s ease-in-out infinite reverse}
+.hp.c{width:40%;height:40%;right:6%;bottom:0;border-radius:200px 200px 8px 8px;animation:float 9s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.spin{position:absolute;left:44%;top:40%;width:150px;height:150px;border-radius:50%;background:var(--wine);display:grid;place-items:center;box-shadow:0 20px 40px -10px #000a;z-index:3}
+.spin svg{position:absolute;inset:0;width:100%;height:100%;animation:rot 18s linear infinite}
+.spin text{font:700 12.5px var(--sans);letter-spacing:.2em;fill:var(--parch)}
+.spin b{font:400 34px var(--serif);color:var(--ochre)}
+@keyframes rot{to{transform:rotate(360deg)}}
+.hero .plaque{left:-30px;bottom:30px;z-index:4}
+.nums{background:var(--wine);color:var(--parch);border-top:1px solid #C8923A55;border-bottom:1px solid #C8923A55}
+.nums .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:38px;padding-bottom:38px}
+.nums div{text-align:center;border-right:1px solid #F3E7CC22}.nums div:last-child{border:0}
+.nums b{display:block;font:400 56px/1 var(--serif);color:#fff}
+.nums span{font-size:14px;color:#EAC9B0}
+.pcard{background:linear-gradient(160deg,#fffaf0,#f6e9cf)}
+.plist button.on{box-shadow:0 14px 30px -16px #7B2629}
+.menu{background:var(--oxblood)}
+.menu .head h2{color:var(--parch)}.menu .head h2 em{color:var(--ochre)}.menu .head p,.menu .mfoot{color:#D7BFA8}.menu .kick{color:var(--ochre)}
+.menu .tabs button{color:#C9AE97}.menu .tabs button.on{color:var(--ochre);border-color:var(--ochre)}
+.mbook{box-shadow:0 50px 100px -40px #000}
+.ticker{background:var(--ochre);color:var(--oxblood)}.ticker i{color:var(--wine)}
+@media(max-width:960px){
+ .topr{display:none!important}
+ .lang button{padding:7px 10px;font-size:13px}
+ .nbtn{display:none}
+ .hero .wrap{grid-template-columns:1fr;padding-top:36px;padding-bottom:60px}
+ .hpics{height:420px}
+ .spin{width:110px;height:110px;left:40%;top:42%}.spin b{font-size:26px}.spin text{font-size:13.5px}
+ .hero .plaque{left:-4px;bottom:6px}
+ .nums .wrap{grid-template-columns:1fr 1fr;gap:26px 10px}.nums div{border:0}.nums b{font-size:42px}
+}
 </style>
 </head>
 <body>
 <div class="top"><div class="wrap">
  <div class="st"><span class="dot" id="dot"></span><span id="stTxt"></span></div>
- <div class="lang"><button class="on" data-l="it">IT</button><button data-l="en">EN</button></div>
+ <div class="topr"><a href="tel:+39066794078">📞 06 679 4078</a><span>·</span><span>Via Rasella 138 · Roma</span></div>
 </div></div>
 
-<nav><div class="wrap">
+<nav id="nav"><div class="wrap">
  <a class="logo" href="#top"><img src="img/logo.png" alt="Sora Lucia"></a>
  <div class="links">
   <a href="#romane"><span class="it">Le romane</span><span class="en">Roman pastas</span></a>
@@ -256,30 +314,45 @@ footer.site b{display:block;color:#fff;margin-bottom:6px}
   <a href="#recensioni"><span class="it">Recensioni</span><span class="en">Reviews</span></a>
   <a href="#visita"><span class="it">Dove siamo</span><span class="en">Visit</span></a>
  </div>
- <a class="btn btn-wine" href="tel:+39066794078"><span class="it">Prenota · 06 679 4078</span><span class="en">Book · +39 06 679 4078</span></a>
+ <div class="navr">
+  <div class="lang" role="group" aria-label="Lingua / Language"><button class="on" data-l="it">🇮🇹 <b>IT</b></button><button data-l="en">🇬🇧 <b>EN</b></button></div>
+  <a class="btn btn-wine nbtn" href="tel:+39066794078"><span class="it">Prenota</span><span class="en">Book</span></a>
+ </div>
 </div></nav>
 
-<header class="hero paper" id="top"><div class="wrap">
- <div class="reveal">
-  <div class="since"><b>dal 1900</b><span><span class="it">Cucina romana</span><span class="en">Roman cooking</span></span></div>
-  <h1><span class="it">Cucina romana,<br><em>come una volta.</em></span><span class="en">Roman food,<br><em>the way it used to be.</em></span></h1>
-  <p class="lead"><span class="it">Cacio e pepe, carbonara, gricia, amatriciana e supplì fatti come si deve – a pochi passi dalla Fontana di Trevi, in una trattoria nata nel 1900 con un solo piatto: pasta e fagioli.</span><span class="en">Cacio e pepe, carbonara, gricia, amatriciana and supplì done properly – a few steps from the Trevi Fountain, in a trattoria that opened in 1900 with a single dish: pasta e fagioli.</span></p>
-  <div class="cta">
-   <a class="btn btn-wine" href="tel:+39066794078">📞 <span class="it">Prenota un tavolo</span><span class="en">Book a table</span></a>
-   <a class="btn btn-line" href="#menu"><span class="it">Guarda il menù</span><span class="en">See the menu</span></a>
+<header class="hero" id="top">
+ <div class="hglow"></div>
+ <div class="wrap">
+  <div class="htext">
+   <div class="since reveal"><span class="ln"></span><span><span class="it">Trattoria romana · Fontana di Trevi</span><span class="en">Roman trattoria · Trevi Fountain</span></span></div>
+   <img class="hlogo reveal" src="img/logo-light.png" alt="Sora Lucia">
+   <h1 class="reveal d1"><span class="it">Cucina romana,<br><em>come una volta.</em></span><span class="en">Roman food,<br><em>the way it used to be.</em></span></h1>
+   <p class="lead reveal d1"><span class="it">Dal 1900, a pochi passi dalla Fontana di Trevi: <b id="rot">cacio e pepe</b> fatta come si deve.</span><span class="en">Since 1900, a few steps from the Trevi Fountain: <b id="rotEn">cacio e pepe</b> done properly.</span></p>
+   <div class="cta reveal d2">
+    <a class="btn btn-gold" href="tel:+39066794078">📞 <span class="it">Prenota un tavolo</span><span class="en">Book a table</span></a>
+    <a class="btn btn-ghost" href="#menu"><span class="it">Guarda il menù</span><span class="en">See the menu</span> →</a>
+   </div>
+   <div class="proof reveal d2">
+    <div><strong>4,4 <span class="stars">★★★★★</span></strong><span class="it">1.880+ recensioni Google</span><span class="en">1,880+ Google reviews</span></div>
+    <div><strong>4,3</strong><span class="it">1.939 su Tripadvisor</span><span class="en">1,939 on Tripadvisor</span></div>
+   </div>
   </div>
-  <div class="proof">
-   <div><strong>4,4 <span class="stars">★★★★★</span></strong><span class="it">1.880+ recensioni Google</span><span class="en">1,880+ Google reviews</span></div>
-   <div><strong>4,3</strong><span class="it">1.939 su Tripadvisor</span><span class="en">1,939 on Tripadvisor</span></div>
-   <div><strong>70</strong><span class="it">posti, due sale</span><span class="en">seats, two rooms</span></div>
+  <div class="hpics reveal d1">
+   <div class="hp a"><img src="img/vongole.jpg" alt="Spaghetti alle vongole"></div>
+   <div class="hp b"><img src="img/sala.jpg" alt="La sala di Sora Lucia"></div>
+   <div class="hp c"><img src="img/tiramisu.jpg" alt="Tiramisù"></div>
+   <div class="spin"><svg viewBox="0 0 200 200"><defs><path id="cp" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#cp">CUCINA ROMANA ✻ DAL 1900 ✻ FONTANA DI TREVI ✻ </textPath></text></svg><b>1900</b></div>
+   <div class="plaque"><small>ROMA · RIONE TREVI</small><b>Via Rasella 138</b><i><span class="it">a 3 minuti dalla metro Barberini</span><span class="en">3 min from Barberini metro</span></i></div>
   </div>
  </div>
- <div class="arch reveal d1">
-  <div class="frame"><img src="img/sala.jpg" alt="La sala di Sora Lucia in Via Rasella"></div>
-  <div class="plaque"><small>ROMA · RIONE TREVI</small><b>Via Rasella 138</b><i><span class="it">a 3 minuti dalla metro Barberini</span><span class="en">3 min from Barberini metro</span></i></div>
-  <div class="seal"><div><b>1900</b><span class="it">Osteria<br>romana</span><span class="en">Roman<br>osteria</span></div></div>
- </div>
-</div></header>
+</header>
+
+<div class="nums"><div class="wrap">
+ <div><b data-n="1900" data-plain="1">1900</b><span class="it">l'anno in cui tutto è iniziato</span><span class="en">the year it all began</span></div>
+ <div><b data-n="125">125</b><span class="it">anni di cucina romana</span><span class="en">years of Roman cooking</span></div>
+ <div><b data-n="1880" data-plus="1">1.880+</b><span class="it">recensioni su Google</span><span class="en">Google reviews</span></div>
+ <div><b data-n="70">70</b><span class="it">posti in due sale</span><span class="en">seats in two rooms</span></div>
+</div></div>
 
 <div class="ticker"><div class="row" id="ticker"></div></div>
 
@@ -523,6 +596,13 @@ if(/lang=en/.test(location.search)){L="en";document.querySelectorAll(".lang butt
 render();setInterval(()=>{if(!document.hidden)status()},60000);
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+
+// rotating dish
+const ROT=["cacio e pepe","carbonara","gricia","amatriciana","supplì","carciofi alla giudia","tiramisù"];let ri=0;
+setInterval(()=>{ri=(ri+1)%ROT.length;["rot","rotEn"].forEach(id=>{const e=document.getElementById(id);e.style.opacity=0;setTimeout(()=>{e.textContent=ROT[ri];e.style.opacity=1},350)})},2400);
+// count-up
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);e.target.querySelectorAll("[data-n]").forEach(el=>{const t=+el.dataset.n,from=el.dataset.plain?1800:0;let s=null;const st=ts=>{if(!s)s=ts;const p=Math.min((ts-s)/1600,1),v=Math.round(from+(t-from)*(1-Math.pow(1-p,3)));el.textContent=(el.dataset.plain?v:v.toLocaleString("it-IT"))+(el.dataset.plus&&p===1?"+":"");if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)})}),{threshold:.4});
+cio.observe(document.querySelector(".nums"));
 </script>
 </body>
 </html>
